@@ -32,6 +32,19 @@
 .navbar-links a:hover {
   color: #ffffff;
 }
+
+#bio {
+  width: 100%;
+  padding: 12px 16px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+#bio > div {
+  margin-bottom: 8px;
+  text-align: left;
+}
+
 .pictureSize 
 {
   width: 700px;
