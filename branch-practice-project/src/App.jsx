@@ -2,7 +2,7 @@ import { useState } from 'react'
 import React from 'react';
 import './components/Navbar.css';
 import Home from './components/Home.jsx';
-import About from './components/About.jsx';
+import AboutPage from './components/About.jsx';
 import HelloPage from './components/Hello-Page.jsx';
 import Bio from './components/Bio.jsx';
 import BioLink from './components/BioLink.jsx';
@@ -25,13 +25,14 @@ function App() {
       
       <ul className="navbar-links">
         <Home onClick={() => setActivePage('home')} />
-        <About />
+        <li><a href="#about" onClick={() => setActivePage('about')}>About</a></li>
         <li><a href="#hello" onClick={() => setActivePage('hello')}>Hello</a></li>
         <BioLink onClick={() => setActivePage('bio')} />
         <ContactLink onClick={() => setActivePage('contact')} />
       </ul>
     </nav>
     {activePage === 'hello' && <HelloPage />}
+    {activePage === 'about' && <AboutPage />}
     {activePage === 'bio' && <Bio />}
     {activePage === 'contact' && <Contact />}
     </>
