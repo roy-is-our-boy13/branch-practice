@@ -6,13 +6,14 @@ import About from './components/About.jsx';
 import Bio from './components/Bio.jsx';
 import BioLink from './components/BioLink.jsx';
 import Contact from './components/Contact.jsx';
+import ContactLink from './components/ContactLink.jsx';
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
-  const [showBio, setShowBio] = useState(true)
+  const [activePage, setActivePage] = useState('bio')
 
   return (
     <>
@@ -22,13 +23,14 @@ function App() {
       </div>
       
       <ul className="navbar-links">
-        <Home onClick={() => setShowBio(false)} />
+        <Home onClick={() => setActivePage('home')} />
         <About />
-        <BioLink onClick={() => setShowBio(true)} />
-        <Contact />
+        <BioLink onClick={() => setActivePage('bio')} />
+        <ContactLink onClick={() => setActivePage('contact')} />
       </ul>
     </nav>
-    {showBio && <Bio />}
+    {activePage === 'bio' && <Bio />}
+    {activePage === 'contact' && <Contact />}
     </>
   )
 }
