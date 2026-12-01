@@ -12,7 +12,7 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [showBio, setShowBio] = useState(true)
 
   return (
     <>
@@ -22,13 +22,13 @@ function App() {
       </div>
       
       <ul className="navbar-links">
-        <Home />
+        <Home onClick={() => setShowBio(false)} />
         <About />
-        <BioLink />
+        <BioLink onClick={() => setShowBio(true)} />
         <Contact />
       </ul>
     </nav>
-    <Bio />
+    {showBio && <Bio />}
     </>
   )
 }

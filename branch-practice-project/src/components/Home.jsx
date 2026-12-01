@@ -1,6 +1,6 @@
-function Home() {
+function Home({ onClick }) {
   return (
-    <li><a href="#home">Home</a></li>
+    <li><a href="#home" onClick={onClick}>Home</a></li>
   )
 }
 

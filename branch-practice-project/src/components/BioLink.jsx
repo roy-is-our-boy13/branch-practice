@@ -1,6 +1,6 @@
-function BioLink() {
+function BioLink({ onClick }) {
   return (
-    <li><a href="#bio">Bio</a></li>
+    <li><a href="#bio" onClick={onClick}>Bio</a></li>
   )
 }
 
