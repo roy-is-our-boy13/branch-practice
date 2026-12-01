@@ -3,7 +3,8 @@ import React from 'react';
 import './components/Navbar.css';
 import Home from './components/Home.jsx';
 import About from './components/About.jsx';
-import Services from './components/Services.jsx';
+import Bio from './components/Bio.jsx';
+import BioLink from './components/BioLink.jsx';
 import Contact from './components/Contact.jsx';
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -23,10 +24,11 @@ function App() {
       <ul className="navbar-links">
         <Home />
         <About />
-        <Services />
+        <BioLink />
         <Contact />
       </ul>
     </nav>
+    <Bio />
     </>
   )
 }
