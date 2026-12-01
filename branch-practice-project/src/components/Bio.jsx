@@ -21,6 +21,7 @@ function Bio() {
     { name: 'Jeremiah', alt: 'Jeremiah', image: '' },
     { name: 'Daniel', alt: 'Daniel', image: '' },
     { name: 'Ezekiel', alt: 'Ezekiel', image: '' },
+    { name: 'Joseph Smith', alt: 'Joseph Smith', image: '' },
   ]
 
   return (
